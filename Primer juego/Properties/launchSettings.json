@@ -1,7 +1,8 @@
 {
   "profiles": {
     "Primer juego": {
-      "commandName": "Project"
+      "commandName": "Project",
+      "remoteDebugEnabled": false
     },
     "WSL": {
       "commandName": "WSL2",

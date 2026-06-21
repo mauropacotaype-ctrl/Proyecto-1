@@ -12,3 +12,4 @@ C:\Users\Mauro\source\repos\Primer juego\Primer juego\obj\Release\net10.0\refint
 C:\Users\Mauro\source\repos\Primer juego\Primer juego\obj\Release\net10.0\Primer juego.pdb
 C:\Users\Mauro\source\repos\Primer juego\Primer juego\obj\Release\net10.0\Primer juego.genruntimeconfig.cache
 C:\Users\Mauro\source\repos\Primer juego\Primer juego\obj\Release\net10.0\ref\Primer juego.dll
+C:\Users\Mauro\source\repos\Primer juego\Primer juego\obj\Release\net10.0\Primer juego.sourcelink.json
