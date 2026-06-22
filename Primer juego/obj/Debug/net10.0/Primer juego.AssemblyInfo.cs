@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Primer juego")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+12df9f509976f467b5a310afd4e52ba0b9bb8e7d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e55198ecd30a133a5765e7313deba6c7be9d554c")]
 [assembly: System.Reflection.AssemblyProductAttribute("Primer juego")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Primer juego")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

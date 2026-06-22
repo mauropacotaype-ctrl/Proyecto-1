@@ -15,7 +15,7 @@ namespace Primer_juego
         public Point LimiteSuperior { get; set; }
         public Point LimiteInferior { get; set; }
         public ConsoleColor Color { get; set; }
-
+    
 
         public Ventana(int ancho, int altura, ConsoleColor color, Point limiteSuperior , Point limiteInferior)
         {
@@ -38,9 +38,13 @@ namespace Primer_juego
             Console.BackgroundColor = Color;
             Console.ForegroundColor = ConsoleColor.White;
             Console.SetCursorPosition(0, 0);
+            
+            
         }
         public void DibujarMarco()
         {
+
+           
             for ( int i = LimiteSuperior.X; i <= LimiteInferior.X; i++)
             {
                 Console.SetCursorPosition(i, LimiteSuperior.Y);
