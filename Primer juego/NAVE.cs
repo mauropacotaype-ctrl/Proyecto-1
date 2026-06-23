@@ -166,7 +166,7 @@ namespace Primer_juego
                 posicionAux.X = VentanaC.LimiteSuperior.X + 1;
             if (posicionAux.X +6 >= VentanaC.LimiteInferior.X)
                 posicionAux.X= VentanaC.LimiteInferior.X - 6 - 1;
-            if (posicionAux.Y <= (VentanaC.LimiteSuperior.Y) +15)  // Limite superior de la ventana + el espacio que ocupa la nave
+            if (posicionAux.Y <= (VentanaC.LimiteSuperior.Y) + 15)  // Limite superior de la ventana + el espacio que ocupa la nave
                 posicionAux.Y = (VentanaC.LimiteSuperior.Y +1) +15;  // Limite inferior de la ventana - el espacio que ocupa la nave
             if (posicionAux.Y +2 >= VentanaC.LimiteInferior.Y)
                 posicionAux.Y = VentanaC.LimiteInferior.Y - 3;
