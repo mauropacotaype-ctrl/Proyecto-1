@@ -18,8 +18,6 @@ void Inciar()
     nave.dibujar();
     enemigo1 = new Enemigo(new Point(85, 10), ConsoleColor.Red, ventana, TipoEnemigo.Normal);
     enemigo1.Dibujar();
-    enemigo2 = new Enemigo(new Point(50, 10), ConsoleColor.Magenta, ventana, TipoEnemigo.Normal);
-    enemigo2.Dibujar();
     enemigoboss = new Enemigo(new Point(120, 10), ConsoleColor.Yellow, ventana, TipoEnemigo.Boss);
     
 
